@@ -1,0 +1,88 @@
+skinlogic/
+├── .env.example
+├── .eslintrc.json
+├── .gitignore
+├── .prettierrc
+├── vercel.json
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.node.json
+├── tailwind.config.js
+├── postcss.config.js
+├── index.html
+├── package.json
+├── server.ts
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.ts
+├── src/
+│   ├── main.tsx
+│   ├── App.tsx
+│   ├── vite-env.d.ts
+│   ├── index.css
+│   ├── components/
+│   │   ├── Layout.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── Footer.tsx
+│   │   ├── SeoHead.tsx
+│   │   ├── ErrorBoundary.tsx
+│   │   └── LoadingSpinner.tsx
+│   ├── contexts/
+│   │   └── LeadCaptureContext.tsx
+│   ├── hooks/
+│   │   ├── useAnalytics.ts
+│   │   └── useLocalStorage.ts
+│   ├── lib/
+│   │   ├── prisma.ts
+│   │   └── validation.ts
+│   ├── middleware/
+│   │   └── auth.ts
+│   ├── modules/
+│   │   ├── home/
+│   │   │   ├── pages/
+│   │   │   │   └── HomePage.tsx
+│   │   │   ├── components/
+│   │   │   │   └── HeroSection.tsx
+│   │   │   ├── types.ts
+│   │   │   └── data/
+│   │   │       └── testimonials.ts
+│   │   ├── diagnostic/
+│   │   │   ├── pages/
+│   │   │   │   └── DiagnosticPage.tsx
+│   │   │   ├── components/
+│   │   │   │   ├── DiagnosticForm.tsx
+│   │   │   │   └── AnalysisResult.tsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useDiagnostic.ts
+│   │   │   ├── services/
+│   │   │   │   └── diagnosticService.ts
+│   │   │   └── types.ts
+│   │   ├── products/
+│   │   │   ├── pages/
+│   │   │   │   └── ProductsPage.tsx
+│   │   │   ├── components/
+│   │   │   │   └── ProductCard.tsx
+│   │   │   ├── hooks/
+│   │   │   │   └── useProducts.ts
+│   │   │   ├── services/
+│   │   │   │   └── productService.ts
+│   │   │   └── types.ts
+│   │   └── partners/
+│   │       ├── pages/
+│   │       │   └── PartnersPage.tsx
+│   │       ├── components/
+│   │       │   └── PartnerCard.tsx
+│   │       ├── hooks/
+│   │       │   └── usePartners.ts
+│   │       ├── services/
+│   │       │   └── partnerService.ts
+│   │       └── types.ts
+│   ├── services/
+│   │   ├── api.ts
+│   │   ├── analytics.ts
+│   │   └── errorHandler.ts
+│   └── types/
+│       └── global.ts
+└── public/
+    ├── favicon.svg
+    └── og-image.jpg

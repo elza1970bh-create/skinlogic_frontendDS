@@ -1,0 +1,79 @@
+skinlogic/
+├── .env.example
+├── .eslintrc.json
+├── .gitignore
+├── .prettierrc
+├── vercel.json
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.node.json
+├── tailwind.config.js
+├── postcss.config.js
+├── index.html
+├── package.json
+├── server.ts
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.ts
+├── public/
+│   ├── favicon.svg
+│   └── og-image.jpg
+└── src/
+    ├── main.tsx
+    ├── App.tsx
+    ├── vite-env.d.ts
+    ├── index.css
+    ├── components/
+    │   ├── Layout.tsx
+    │   ├── Navbar.tsx
+    │   ├── Footer.tsx
+    │   ├── SeoHead.tsx
+    │   ├── ErrorBoundary.tsx
+    │   └── LoadingSpinner.tsx
+    ├── contexts/
+    │   └── LeadCaptureContext.tsx
+    ├── hooks/
+    │   ├── useAnalytics.ts
+    │   └── useLocalStorage.ts
+    ├── services/
+    │   ├── api.ts
+    │   ├── errorHandler.ts
+    │   └── analytics.ts
+    └── modules/
+        ├── home/
+        │   ├── types.ts
+        │   ├── data/
+        │   │   └── testimonials.ts
+        │   └── pages/
+        │       └── HomePage.tsx
+        ├── diagnostic/
+        │   ├── types.ts
+        │   ├── services/
+        │   │   └── diagnosticService.ts
+        │   ├── hooks/
+        │   │   └── useDiagnostic.ts
+        │   ├── components/
+        │   │   ├── DiagnosticForm.tsx
+        │   │   └── AnalysisResult.tsx
+        │   └── pages/
+        │       └── DiagnosticPage.tsx
+        ├── products/
+        │   ├── types.ts
+        │   ├── services/
+        │   │   └── productService.ts
+        │   ├── hooks/
+        │   │   └── useProducts.ts
+        │   ├── components/
+        │   │   └── ProductCard.tsx
+        │   └── pages/
+        │       └── ProductsPage.tsx
+        └── partners/
+            ├── types.ts
+            ├── services/
+            │   └── partnerService.ts
+            ├── hooks/
+            │   └── usePartners.ts
+            ├── components/
+            │   └── PartnerCard.tsx
+            └── pages/
+                └── PartnersPage.tsx

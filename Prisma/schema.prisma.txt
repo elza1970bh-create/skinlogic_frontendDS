@@ -1,0 +1,60 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id           String   @id @default(cuid())
+  name         String
+  description  String
+  price        Float
+  category     Category
+  imageUrl     String?
+  affiliateUrl String?
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([category])
+  @@index([active])
+}
+
+model Partner {
+  id         String   @id @default(cuid())
+  name       String
+  logo       String?
+  website    String?
+  commission Float?
+  active     Boolean  @default(true)
+  leads      Lead[]
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([active])
+}
+
+model Lead {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  phone     String?
+  partner   Partner? @relation(fields: [partnerId], references: [id])
+  partnerId String?
+  source    String?
+  createdAt DateTime @default(now())
+
+  @@index([email])
+  @@index([createdAt])
+}
+
+enum Category {
+  CLEANSER
+  MOISTURIZER
+  SERUM
+  SUNSCREEN
+  TREATMENT
+}
